@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,detection-program-1,admin_group_changes_alerted,Admin-group changes not alerted,New local admins are escalation made permanent.,Alert on every privileged group membership change.,48.5,D,UNGUARDED
+critical,detection-program-2,token_manipulation_detected,Token manipulation not detected,Stolen tokens escalate without new logons.,Detect impersonation and token-theft patterns.,48.5,D,UNGUARDED
+critical,detection-program-3,admin_group_changes_alerted,Admin-group changes not alerted,New local admins are escalation made permanent.,Alert on every privileged group membership change.,48.5,D,UNGUARDED
+high,detection-program-1,kernel_exploit_signals,Kernel exploit signals absent,Crashes before escalation are a tell.,"Correlate driver loads, crashes and new privileges.",48.5,D,UNGUARDED
+high,detection-program-1,service_misconfig_scanned,Service misconfigurations not scanned,Writable service paths hand out SYSTEM.,Scan unquoted paths and writable service binaries.,48.5,D,UNGUARDED
+high,detection-program-2,sudo_abuse_monitored,Sudo abuse not monitored,"Sudo rules are escalation policy, rarely reviewed.",Monitor sudo use and review sudoers changes.,48.5,D,UNGUARDED
+high,detection-program-3,kernel_exploit_signals,Kernel exploit signals absent,Crashes before escalation are a tell.,"Correlate driver loads, crashes and new privileges.",48.5,D,UNGUARDED
+high,detection-program-3,service_misconfig_scanned,Service misconfigurations not scanned,Writable service paths hand out SYSTEM.,Scan unquoted paths and writable service binaries.,48.5,D,UNGUARDED
+medium,detection-program-1,privileged_logon_baselined,Privileged logons not baselined,Odd-hour admin logons precede ransomware.,Baseline privileged logon sources and hours.,48.5,D,UNGUARDED
+medium,detection-program-2,uac_bypass_signals,UAC bypass not signalled,Auto-elevate abuse is a standard loader step.,Detect known UAC bypass registry and COM patterns.,48.5,D,UNGUARDED
+medium,detection-program-3,privileged_logon_baselined,Privileged logons not baselined,Odd-hour admin logons precede ransomware.,Baseline privileged logon sources and hours.,48.5,D,UNGUARDED
+low,detection-program-2,purple_team_validated,Coverage not purple-team validated,"Untested detections are assumptions, not coverage.",Validate each detection with controlled escalation tests.,48.5,D,UNGUARDED

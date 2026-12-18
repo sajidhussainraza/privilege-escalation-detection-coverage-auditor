@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "detection_programs": [
+    {
+      "id": "detection-program-1",
+      "criticality": "critical",
+      "admin_group_changes_alerted": true,
+      "token_manipulation_detected": true,
+      "service_misconfig_scanned": true,
+      "sudo_abuse_monitored": true,
+      "kernel_exploit_signals": true,
+      "uac_bypass_signals": true,
+      "privileged_logon_baselined": true,
+      "purple_team_validated": true
+    },
+    {
+      "id": "detection-program-2",
+      "criticality": "high",
+      "admin_group_changes_alerted": true,
+      "token_manipulation_detected": true,
+      "service_misconfig_scanned": true,
+      "sudo_abuse_monitored": true,
+      "kernel_exploit_signals": true,
+      "uac_bypass_signals": true,
+      "privileged_logon_baselined": true,
+      "purple_team_validated": true
+    },
+    {
+      "id": "detection-program-3",
+      "criticality": "medium",
+      "admin_group_changes_alerted": true,
+      "token_manipulation_detected": true,
+      "service_misconfig_scanned": true,
+      "sudo_abuse_monitored": true,
+      "kernel_exploit_signals": true,
+      "uac_bypass_signals": true,
+      "privileged_logon_baselined": true,
+      "purple_team_validated": true
+    }
+  ]
+}

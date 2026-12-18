@@ -1,0 +1,221 @@
+{
+  "tool": "privilege-escalation-detection-coverage-auditor",
+  "version": "1.0.0",
+  "title": "Privilege Escalation Detection Coverage Auditor",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "detection-program-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "detection-program-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "detection-program-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "detection-program-1",
+      "id": "admin_group_changes_alerted",
+      "title": "Admin-group changes not alerted",
+      "detail": "New local admins are escalation made permanent.",
+      "fix": "Alert on every privileged group membership change."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-1",
+      "id": "token_manipulation_detected",
+      "title": "Token manipulation not detected",
+      "detail": "Stolen tokens escalate without new logons.",
+      "fix": "Detect impersonation and token-theft patterns."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-2",
+      "id": "admin_group_changes_alerted",
+      "title": "Admin-group changes not alerted",
+      "detail": "New local admins are escalation made permanent.",
+      "fix": "Alert on every privileged group membership change."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-2",
+      "id": "token_manipulation_detected",
+      "title": "Token manipulation not detected",
+      "detail": "Stolen tokens escalate without new logons.",
+      "fix": "Detect impersonation and token-theft patterns."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-3",
+      "id": "admin_group_changes_alerted",
+      "title": "Admin-group changes not alerted",
+      "detail": "New local admins are escalation made permanent.",
+      "fix": "Alert on every privileged group membership change."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-3",
+      "id": "token_manipulation_detected",
+      "title": "Token manipulation not detected",
+      "detail": "Stolen tokens escalate without new logons.",
+      "fix": "Detect impersonation and token-theft patterns."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "kernel_exploit_signals",
+      "title": "Kernel exploit signals absent",
+      "detail": "Crashes before escalation are a tell.",
+      "fix": "Correlate driver loads, crashes and new privileges."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "service_misconfig_scanned",
+      "title": "Service misconfigurations not scanned",
+      "detail": "Writable service paths hand out SYSTEM.",
+      "fix": "Scan unquoted paths and writable service binaries."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "sudo_abuse_monitored",
+      "title": "Sudo abuse not monitored",
+      "detail": "Sudo rules are escalation policy, rarely reviewed.",
+      "fix": "Monitor sudo use and review sudoers changes."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-2",
+      "id": "kernel_exploit_signals",
+      "title": "Kernel exploit signals absent",
+      "detail": "Crashes before escalation are a tell.",
+      "fix": "Correlate driver loads, crashes and new privileges."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-2",
+      "id": "service_misconfig_scanned",
+      "title": "Service misconfigurations not scanned",
+      "detail": "Writable service paths hand out SYSTEM.",
+      "fix": "Scan unquoted paths and writable service binaries."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-2",
+      "id": "sudo_abuse_monitored",
+      "title": "Sudo abuse not monitored",
+      "detail": "Sudo rules are escalation policy, rarely reviewed.",
+      "fix": "Monitor sudo use and review sudoers changes."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "kernel_exploit_signals",
+      "title": "Kernel exploit signals absent",
+      "detail": "Crashes before escalation are a tell.",
+      "fix": "Correlate driver loads, crashes and new privileges."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "service_misconfig_scanned",
+      "title": "Service misconfigurations not scanned",
+      "detail": "Writable service paths hand out SYSTEM.",
+      "fix": "Scan unquoted paths and writable service binaries."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "sudo_abuse_monitored",
+      "title": "Sudo abuse not monitored",
+      "detail": "Sudo rules are escalation policy, rarely reviewed.",
+      "fix": "Monitor sudo use and review sudoers changes."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-1",
+      "id": "privileged_logon_baselined",
+      "title": "Privileged logons not baselined",
+      "detail": "Odd-hour admin logons precede ransomware.",
+      "fix": "Baseline privileged logon sources and hours."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-1",
+      "id": "uac_bypass_signals",
+      "title": "UAC bypass not signalled",
+      "detail": "Auto-elevate abuse is a standard loader step.",
+      "fix": "Detect known UAC bypass registry and COM patterns."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-2",
+      "id": "privileged_logon_baselined",
+      "title": "Privileged logons not baselined",
+      "detail": "Odd-hour admin logons precede ransomware.",
+      "fix": "Baseline privileged logon sources and hours."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-2",
+      "id": "uac_bypass_signals",
+      "title": "UAC bypass not signalled",
+      "detail": "Auto-elevate abuse is a standard loader step.",
+      "fix": "Detect known UAC bypass registry and COM patterns."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-3",
+      "id": "privileged_logon_baselined",
+      "title": "Privileged logons not baselined",
+      "detail": "Odd-hour admin logons precede ransomware.",
+      "fix": "Baseline privileged logon sources and hours."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-3",
+      "id": "uac_bypass_signals",
+      "title": "UAC bypass not signalled",
+      "detail": "Auto-elevate abuse is a standard loader step.",
+      "fix": "Detect known UAC bypass registry and COM patterns."
+    },
+    {
+      "severity": "low",
+      "subject": "detection-program-1",
+      "id": "purple_team_validated",
+      "title": "Coverage not purple-team validated",
+      "detail": "Untested detections are assumptions, not coverage.",
+      "fix": "Validate each detection with controlled escalation tests."
+    },
+    {
+      "severity": "low",
+      "subject": "detection-program-2",
+      "id": "purple_team_validated",
+      "title": "Coverage not purple-team validated",
+      "detail": "Untested detections are assumptions, not coverage.",
+      "fix": "Validate each detection with controlled escalation tests."
+    },
+    {
+      "severity": "low",
+      "subject": "detection-program-3",
+      "id": "purple_team_validated",
+      "title": "Coverage not purple-team validated",
+      "detail": "Untested detections are assumptions, not coverage.",
+      "fix": "Validate each detection with controlled escalation tests."
+    }
+  ]
+}

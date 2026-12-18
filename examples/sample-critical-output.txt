@@ -1,0 +1,86 @@
+Privilege Escalation Detection Coverage Auditor
+===============================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - detection-program-1: 0.0/100 (critical)
+  - detection-program-2: 0.0/100 (high)
+  - detection-program-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] detection-program-1: Admin-group changes not alerted
+  New local admins are escalation made permanent.
+  Fix: Alert on every privileged group membership change.
+[CRITICAL] detection-program-1: Token manipulation not detected
+  Stolen tokens escalate without new logons.
+  Fix: Detect impersonation and token-theft patterns.
+[CRITICAL] detection-program-2: Admin-group changes not alerted
+  New local admins are escalation made permanent.
+  Fix: Alert on every privileged group membership change.
+[CRITICAL] detection-program-2: Token manipulation not detected
+  Stolen tokens escalate without new logons.
+  Fix: Detect impersonation and token-theft patterns.
+[CRITICAL] detection-program-3: Admin-group changes not alerted
+  New local admins are escalation made permanent.
+  Fix: Alert on every privileged group membership change.
+[CRITICAL] detection-program-3: Token manipulation not detected
+  Stolen tokens escalate without new logons.
+  Fix: Detect impersonation and token-theft patterns.
+[HIGH] detection-program-1: Kernel exploit signals absent
+  Crashes before escalation are a tell.
+  Fix: Correlate driver loads, crashes and new privileges.
+[HIGH] detection-program-1: Service misconfigurations not scanned
+  Writable service paths hand out SYSTEM.
+  Fix: Scan unquoted paths and writable service binaries.
+[HIGH] detection-program-1: Sudo abuse not monitored
+  Sudo rules are escalation policy, rarely reviewed.
+  Fix: Monitor sudo use and review sudoers changes.
+[HIGH] detection-program-2: Kernel exploit signals absent
+  Crashes before escalation are a tell.
+  Fix: Correlate driver loads, crashes and new privileges.
+[HIGH] detection-program-2: Service misconfigurations not scanned
+  Writable service paths hand out SYSTEM.
+  Fix: Scan unquoted paths and writable service binaries.
+[HIGH] detection-program-2: Sudo abuse not monitored
+  Sudo rules are escalation policy, rarely reviewed.
+  Fix: Monitor sudo use and review sudoers changes.
+[HIGH] detection-program-3: Kernel exploit signals absent
+  Crashes before escalation are a tell.
+  Fix: Correlate driver loads, crashes and new privileges.
+[HIGH] detection-program-3: Service misconfigurations not scanned
+  Writable service paths hand out SYSTEM.
+  Fix: Scan unquoted paths and writable service binaries.
+[HIGH] detection-program-3: Sudo abuse not monitored
+  Sudo rules are escalation policy, rarely reviewed.
+  Fix: Monitor sudo use and review sudoers changes.
+[MEDIUM] detection-program-1: Privileged logons not baselined
+  Odd-hour admin logons precede ransomware.
+  Fix: Baseline privileged logon sources and hours.
+[MEDIUM] detection-program-1: UAC bypass not signalled
+  Auto-elevate abuse is a standard loader step.
+  Fix: Detect known UAC bypass registry and COM patterns.
+[MEDIUM] detection-program-2: Privileged logons not baselined
+  Odd-hour admin logons precede ransomware.
+  Fix: Baseline privileged logon sources and hours.
+[MEDIUM] detection-program-2: UAC bypass not signalled
+  Auto-elevate abuse is a standard loader step.
+  Fix: Detect known UAC bypass registry and COM patterns.
+[MEDIUM] detection-program-3: Privileged logons not baselined
+  Odd-hour admin logons precede ransomware.
+  Fix: Baseline privileged logon sources and hours.
+[MEDIUM] detection-program-3: UAC bypass not signalled
+  Auto-elevate abuse is a standard loader step.
+  Fix: Detect known UAC bypass registry and COM patterns.
+[LOW] detection-program-1: Coverage not purple-team validated
+  Untested detections are assumptions, not coverage.
+  Fix: Validate each detection with controlled escalation tests.
+[LOW] detection-program-2: Coverage not purple-team validated
+  Untested detections are assumptions, not coverage.
+  Fix: Validate each detection with controlled escalation tests.
+[LOW] detection-program-3: Coverage not purple-team validated
+  Untested detections are assumptions, not coverage.
+  Fix: Validate each detection with controlled escalation tests.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
